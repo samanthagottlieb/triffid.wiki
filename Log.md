@@ -1,7 +1,7 @@
 # Triffid BTS
 
 ### Day 1
-Much excite! We were assigned out groups and MASS-ive Attack was formed.
+Much excite! We were assigned our groups and MASS-ive Attack was formed.
 
 We spent the morning deciding what to build for our two-week final project, going over the pros and cons of a few ideas. We discussed our personal goals for the project and put together a charter that emphasised having fun, supporting each other in our learning and working hard to build something we are all proud of.
 
