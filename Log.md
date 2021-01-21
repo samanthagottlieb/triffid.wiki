@@ -14,3 +14,10 @@ We put together some mockups for our plant tracker app, Triffid. This helped us 
 Then we split into pairs by running .sample(2) on an array of our names :) 
 
 Margarida and Samantha got to work on the front end, while Annabel and Symion started on the back end.
+
+### Day 3
+
+As previously agreed and following Agile principles, we’ve swapped pairs and while Annabel and Samantha worked on the back end, Symion and Margarida dedicated to the front end. 
+The back end pair added authentication feature, guaranteeing that users can only access the app if they are logged in. In order to reduce user friction, the login implementation will generate a JWT that will last for four weeks. 
+On the front end, apart from login and sign up features, a Plant Card view was created and, subsequently, stylised.  
+By the end of the day, both teams reconvened for a quick retro and reviewed each other’s work, merging pull requests.
