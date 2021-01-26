@@ -22,7 +22,10 @@ The back end pair added authentication feature, guaranteeing that users can only
 On the front end, apart from login and sign up features, a Plant Card view was created and, subsequently, stylised.  
 By the end of the day, both teams reconvened for a quick retro and reviewed each other’s work, merging pull requests.
 
-### Day 4
+### Day 4
 
 We split into two pairs for the day - Annabel and Symion worked on the front end and Margarida and Samantha on the backend. The front end team built the forms for user signup, login and for adding a plant. Margarida and Samantha familiarised themselves with the backend and looked into linking a user when adding a plant to their terrarium.
 
+### Day 5
+
+We swapped pairs again, as planned, and Symion & Samantha worked on the frontend while Annabel & Margarida worked on the backend. S & S worked on linking the login and signup buttons to different pages. A & M worked on linking plants to a specific user. We finished the day debugging the backend as a team, finally managing to link plants with their user!
