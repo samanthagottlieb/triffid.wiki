@@ -50,7 +50,7 @@ We finished the day very happy with what we'd achieved over the weekend and feel
 
 Because none of us had experience with the MERN stack, we started the project prioritising building the app, in order to learn how each component worked. Consequently we neglected testing... Today was the day to focus on this! Annabel and Samantha set up testing in the backend, while Margarida and Symion continued building features and debugging in the front end.
 
-We decided to use Jest for testing and to connect to a temporary database in memory, specifically for testing. After accidentally deleting all the contents of our existing database several times, we figured out how to connect to, clear and close our test database. Meanwhile, Symion and Margarida created a logout button, linked the edit and delete plant functionalities to the server, and attempted to add a date picker for selecting the last date the plant was watered. Adding a date picker was quite the challenge, and it was definitely Symion vs. the date picker for a while. By late evening the date picker still wouldn't comply.
+We decided to use Jest for testing and to connect to a temporary database in memory, specifically for testing. After accidentally deleting all the contents of our existing database several times, we figured out how to connect to, clear and close our test database. Meanwhile, Symion and Margarida created a logout button, linked the edit and delete plant functionalities to the server, and attempted to add a date picker for selecting the last date the plant was watered. Adding a date picker was quite the challenge, and it was definitely Symion vs. the date picker for a while. By late evening the date picker still wouldn't comply...
 
 ### Day 9 - Tuesday
 
