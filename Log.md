@@ -40,8 +40,14 @@ In the afternoon we linked the front end with the back end, which went much more
 
 ### Day 7 - Sunday
 
-We began the day optimistic that we'd finish implementing Context quickly and then talk through with Margarida what she missed the day before. A few hours and lots of talking through each step with each other later and we had finally done it! We then reviewed all our pull requests from the day before, filling Margarida in on what was happening in the code.
+We began the day optimistic that we'd finish implementing Context quickly and then talk through with Margarida what she'd missed the day before. It proved more complex to understand than we'd expected! A few hours and lots of talking through each step with each other later and we had finally done it! We then reviewed all our pull requests from the day before, filling Margarida in on what was happening in the code.
 
 Our next challenge was navigation. We spent a lengthy amount of time rearranging navigators and screen components on the main app file, to no avail. After consulting many articles and youtube tutorials, Annabel solved it! We needed to create a main navigation file. 
 
 We finished the day very happy with what we'd achieved over the weekend and feeling excited to add new features over the next few days.
+
+### Day 8 - Monday
+
+Because none of us had experience with the MERN stack, we started the project prioritising building the app, in order to learn how each component worked. Consequently we neglected testing... Today was the day to focus on this! Annabel and Samantha set up testing in the backend, while Margarida and Symion continued building features and debugging in the front end.
+
+We decided to use Jest for testing and to connect to a temporary database in memory, specifically for testing. After accidentally deleting all the contents of our existing database several times, we figured out how to connect to, clear and close our test database. Meanwhile Symion and Margarida created a logout button and implemented a date picker for selecting the last date the plant was watered.
