@@ -65,3 +65,6 @@ By the afternoon, Hyko had found a large loaf of bread, the entire thing which h
 After 9 long days of intense working, the tiredness caught up with us today! However, as the feature freeze deadline was Wednesday evening, this motivated us to overcome the final few hurdles. Margarida and Symion finished setting up the Discover feature with the Trefle API, adding links from the different plants to a Google search of the specific plant. Meanwhile, Annabel and Samantha continued unit testing the backend. We regrouped several times to debug various issues, such as making the default plant image appear when no photo is uploaded and fixing autocapitalisation in signup.
 
 We finished the day tired, but happy to have created a mobile app with in app notifications and several useful features, including one that integrates an external API.
+
+### Day 11 - Thursday
+
